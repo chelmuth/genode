@@ -1,0 +1,24 @@
+config | bios_handoff: no
+
++ policy | label_prefix: usb_webcam ->
+  .
+  . USB configuration for Slot A jitsi test. Only one VM should be executed at
+  . the same time!
+  .
+  . available devices are listed at /report/runtime/usb/devices
+  .
+  + device | vendor_id: 0x30c9 | product_id: 0x00e6 | . HP ZBook 8 G1i
+  + device | vendor_id: 0x0408 | product_id: 0x5498 | . HP ZBook X G2i 16
+
++ policy | label_prefix: vm_ubuntu
+  x device | vendor_id: 0xb0e | product_id: 0x0422 | . Headset jabra
+  x device | vendor_id: 0xb0e | product_id: 0x0420 | . Headset jabra
+  x device | vendor_id: 0xd8c | product_id: 0x0014 | . Headset newbee
+  x device | vendor_id: 0x47f | product_id: 0xc053 | . Headset plantronics
+
++ policy | label_prefix: vm_windows
+  x device | vendor_id: 0xb0e | product_id: 0x0422 | . Headset jabra
+  x device | vendor_id: 0xb0e | product_id: 0x0420 | . Headset jabra
+  x device | vendor_id: 0xd8c | product_id: 0x0014 | . Headset newbee
+  x device | vendor_id: 0x47f | product_id: 0xc053 | . Headset plantronics
+-

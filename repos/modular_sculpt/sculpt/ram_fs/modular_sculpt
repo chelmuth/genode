@@ -1,0 +1,14 @@
+config
++ vfs
+  + ram
+  + import
+    + dir depot
+      + ram
+      + tar depot.tar
+    + dir vm
+      + ram | . nvram files?
+      + tar vbox_files.tar
+  + dir shared
+    + ram
++ default-policy | root: / | writeable: yes
+-

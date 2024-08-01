@@ -1,0 +1,6 @@
+option
++ child video_bridge | pkg: video_bridge | priority: media
+  + provides
+    + gui
+    + capture
+-
