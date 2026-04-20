@@ -30,3 +30,4 @@ ohci.patch
 sharedclipboard.patch
 log.patch
 svga_obsolete_commands.patch
+audio_48khz.patch
