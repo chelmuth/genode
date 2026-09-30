@@ -1,5 +1,13 @@
 option
 + child acpi_support | pkg: acpica | priority: media
+  + config
+         reset:            yes
+         poweroff:         yes
+         report:           yes
+         report_period_ms: 20000
+         use_gpe:          no
+         sleep:            yes
+         poll_reg:         yes
   + connect
     + io_mem            | + parent
     + io_port           | + parent
