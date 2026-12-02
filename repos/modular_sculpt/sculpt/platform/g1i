@@ -101,7 +101,7 @@ config | verbose: yes
     + policy | label: usb    | info: yes  | + pci | class: USB
     + policy | label: wifi   | info: yes  | + pci | class: WIFI
 
-    + policy | label: intel_gpu | info: yes
+    + policy | label: intel_fb | info: yes
     | + pci | class: VGA
     | + pci | class: ISABRIDGE
 

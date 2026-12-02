@@ -138,25 +138,12 @@ option
     + report     | + child report
     + usb_host   | + child usb
 
-+ child intel_gpu | binary: intel_gpu | ram: 32M | caps: 1400 | priority: media | enabled: yes
-  + managed | max_ram: 256M | max_caps: 5000
-  + provides
-    + gpu
-    + dma
-    + platform
-  + connect
-    + dma        | + child platform | label: intel_gpu
-    + platform   | + child platform | label: intel_gpu
-    + rom config | + child model    | label: child/gpu
-    + rom system | + child model    | label: system
-    + rm         | + parent
-
 + child intel_fb | binary: pc_intel_fb | ram: 16M | caps: 800 | priority: media | enabled: yes
   + managed | max_ram: 256M | max_caps: 5000
   + heartbeat | restart_after_skipped: 2
   + connect
-    + dma                         | + child intel_gpu
-    + platform                    | + child intel_gpu
+    + dma                         | + child platform | label: intel_fb
+    + platform                    | + child platform | label: intel_fb
     + capture                     | + child gui
     + report                      | + child report
     + rom config                  | + child model  | label: fb
