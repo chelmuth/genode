@@ -104,6 +104,7 @@ config | verbose: yes
     + policy | label: intel_fb | info: yes
     | + pci | class: VGA
     | + pci | class: ISABRIDGE
+    | + pci | class: USB4
 
     + policy | label: touchpad  | info: yes
     | + pci | vendor_id: 0x8086 | device_id: 0x7778
