@@ -271,7 +271,7 @@ config | prio_levels: 2
     + service Report                        | + child report_rom
     + any-service                           | + parent
 
-+ start runtime | caps: 50000 | ram: 32G | priority: -1 | managing_system: yes
++ start runtime | caps: 50000 | ram: 62G | priority: -1 | managing_system: yes
   + binary monitor
   + route
     + service ROM         | label: config          | + child report_rom
