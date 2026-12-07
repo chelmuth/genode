@@ -1,6 +1,6 @@
 option
 
-+ child vm_ubuntu24_Slot_B | pkg: vm7_block_capture | priority: default
++ child vm_ubuntu24_Slot_B | pkg: vm7_block_capture | ram: 25500M | priority: default
   + affinity | xpos: 8 | ypos: 0 | width: 4 | height: 1
   + config | vbox_file: machine.vbox7 | xhci: yes | vm_name: linux | capslock: rom
            | ld_verbose: yes

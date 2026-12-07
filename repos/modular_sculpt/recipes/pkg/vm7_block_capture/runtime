@@ -1,4 +1,4 @@
-runtime | ram: 12G | caps: 8000 | binary: virtualbox7
+runtime | ram: 32G | caps: 8000 | binary: virtualbox7
 
 + requires
   + audio_in

@@ -1,6 +1,6 @@
 option
 
-+ child vm_ubuntu24_Slot_A | pkg: vm7_block_capture | priority: default
++ child vm_ubuntu24_Slot_A | pkg: vm7_block_capture | ram: 25500M | priority: default
   . child name differs from option to be in line with labels in policies
   + affinity | xpos: 4 | ypos: 0 | width: 4 | height: 1
   + config | vbox_file: machine.vbox7 | xhci: yes | vm_name: linux | capslock: rom

@@ -16,7 +16,7 @@
         <X2APIC enabled="true"/>
       </CPU>
       <Chipset type="ICH9"/>
-      <Memory RAMSize="8192"/>
+      <Memory RAMSize="24576"/>
       <!-- types: BIOS, EFI, EFI32, EFI64, EFIDUAL -->
       <Firmware type="EFI"/>
       <!-- TPM -->
